@@ -1,59 +1,59 @@
 {
- "generated": "2026-11-28T06:15-07:00",
+ "generated": "2026-11-28T14:02-07:00",
  "midc_last_delivery": "2026-11-27",
- "us5_bias": 50.8,
+ "us5_bias": 65.1,
  "periods": {
   "mtd": {
    "us": {
     "exp_mwh": 138372,
-    "imp_mwh": 159295,
-    "net_mwh": -20923,
+    "imp_mwh": 164805,
+    "net_mwh": -26433,
     "exp_cad": 9689276,
-    "imp_cad": 9727675,
-    "net_cad": -38399,
-    "hours": 654,
-    "est_hours": 29,
-    "prov_hours": 29,
+    "imp_cad": 10047398,
+    "net_cad": -358122,
+    "hours": 662,
+    "est_hours": 37,
+    "prov_hours": 37,
     "avg_exp_price": 70.02,
-    "avg_imp_price": 61.07,
-    "through": "2026-11-28T05:00:00-07:00"
+    "avg_imp_price": 60.97,
+    "through": "2026-11-28T13:00:00-07:00"
    },
    "ab": {
     "exp_mwh": 7582,
-    "imp_mwh": 258531,
-    "net_mwh": -250949,
+    "imp_mwh": 265611,
+    "net_mwh": -258029,
     "exp_cad": 908748,
-    "imp_cad": 4149633,
-    "net_cad": -3240885,
-    "hours": 654,
-    "est_hours": 0,
-    "prov_hours": 654,
+    "imp_cad": 4276713,
+    "net_cad": -3367965,
+    "hours": 662,
+    "est_hours": 1,
+    "prov_hours": 662,
     "avg_exp_price": 119.85,
-    "avg_imp_price": 16.05,
-    "through": "2026-11-28T05:00:00-07:00"
+    "avg_imp_price": 16.1,
+    "through": "2026-11-28T13:00:00-07:00"
    },
    "total": {
     "exp_mwh": 145954,
-    "imp_mwh": 417826,
-    "net_mwh": -271871,
+    "imp_mwh": 430416,
+    "net_mwh": -284462,
     "exp_cad": 10598024,
-    "imp_cad": 13877308,
-    "net_cad": -3279283,
+    "imp_cad": 14324112,
+    "net_cad": -3726087,
     "avg_exp_price": 72.61,
-    "avg_imp_price": 33.21
+    "avg_imp_price": 33.28
    },
    "label": "November 2026 to date",
    "start": "2026-11-01T00:00:00-07:00",
-   "end": "2026-11-28T06:15:19.887233-07:00",
+   "end": "2026-11-28T14:02:20.480095-07:00",
    "completeness": {
-    "calendar_hours": 655,
+    "calendar_hours": 663,
     "us": {
-     "valued_hours": 654,
+     "valued_hours": 662,
      "missing_to_through": 0,
      "lag_hours": 1
     },
     "ab": {
-     "valued_hours": 654,
+     "valued_hours": 662,
      "missing_to_through": 0,
      "lag_hours": 1
     }
@@ -64,7 +64,7 @@
     "peak_net_import_t": "2026-11-26T21:00:00-07:00",
     "peak_net_export_mw": 1609,
     "peak_net_export_t": "2026-11-03T15:00:00-07:00",
-    "net_import_hours_pct": 72.3,
+    "net_import_hours_pct": 72.7,
     "load_from": "2026-11-01T00:00:00-07:00",
     "load_through": "2026-11-26T00:00:00-07:00",
     "load_mwh": 4767624,
@@ -172,54 +172,54 @@
   "ytd": {
    "us": {
     "exp_mwh": 8401086,
-    "imp_mwh": 1102867,
-    "net_mwh": 7298219,
+    "imp_mwh": 1108377,
+    "net_mwh": 7292709,
     "exp_cad": 418026443,
-    "imp_cad": 25833387,
-    "net_cad": 392193056,
-    "hours": 7949,
-    "est_hours": 29,
-    "prov_hours": 29,
+    "imp_cad": 26153111,
+    "net_cad": 391873332,
+    "hours": 7957,
+    "est_hours": 37,
+    "prov_hours": 37,
     "avg_exp_price": 49.76,
-    "avg_imp_price": 23.42,
-    "through": "2026-11-28T05:00:00-07:00"
+    "avg_imp_price": 23.6,
+    "through": "2026-11-28T13:00:00-07:00"
    },
    "ab": {
     "exp_mwh": 657904,
-    "imp_mwh": 1247959,
-    "net_mwh": -590055,
+    "imp_mwh": 1255039,
+    "net_mwh": -597135,
     "exp_cad": 39441952,
-    "imp_cad": 18874657,
-    "net_cad": 20567294,
-    "hours": 7949,
-    "est_hours": 0,
-    "prov_hours": 654,
+    "imp_cad": 19001737,
+    "net_cad": 20440214,
+    "hours": 7957,
+    "est_hours": 1,
+    "prov_hours": 662,
     "avg_exp_price": 59.95,
-    "avg_imp_price": 15.12,
-    "through": "2026-11-28T05:00:00-07:00"
+    "avg_imp_price": 15.14,
+    "through": "2026-11-28T13:00:00-07:00"
    },
    "total": {
     "exp_mwh": 9058990,
-    "imp_mwh": 2350826,
-    "net_mwh": 6708165,
+    "imp_mwh": 2363416,
+    "net_mwh": 6695574,
     "exp_cad": 457468395,
-    "imp_cad": 44708045,
-    "net_cad": 412760350,
+    "imp_cad": 45154848,
+    "net_cad": 412313546,
     "avg_exp_price": 50.5,
-    "avg_imp_price": 19.02
+    "avg_imp_price": 19.11
    },
    "label": "2026 to date",
    "start": "2026-01-01T00:00:00-08:00",
-   "end": "2026-11-28T06:15:19.887233-07:00",
+   "end": "2026-11-28T14:02:20.480095-07:00",
    "completeness": {
-    "calendar_hours": 7950,
+    "calendar_hours": 7958,
     "us": {
-     "valued_hours": 7949,
+     "valued_hours": 7957,
      "missing_to_through": 0,
      "lag_hours": 1
     },
     "ab": {
-     "valued_hours": 7949,
+     "valued_hours": 7957,
      "missing_to_through": 0,
      "lag_hours": 1
     }
@@ -230,7 +230,7 @@
     "peak_net_import_t": "2026-01-11T10:00:00-08:00",
     "peak_net_export_mw": 2979,
     "peak_net_export_t": "2026-07-21T05:00:00-07:00",
-    "net_import_hours_pct": 25.1,
+    "net_import_hours_pct": 25.2,
     "load_from": "2026-01-01T00:00:00-08:00",
     "load_through": "2026-11-26T00:00:00-07:00",
     "load_mwh": 59640460,
@@ -253,13 +253,13 @@
    },
    "same_period_last_year": {
     "exp_mwh": 2062786,
-    "imp_mwh": 7090541,
-    "net_mwh": -5027755,
+    "imp_mwh": 7099319,
+    "net_mwh": -5036533,
     "exp_cad": 171319157,
-    "imp_cad": 249145990,
-    "net_cad": -77826833,
+    "imp_cad": 249581845,
+    "net_cad": -78262688,
     "avg_exp_price": 83.05,
-    "avg_imp_price": 35.14
+    "avg_imp_price": 35.16
    }
   },
   "prev_year": {
@@ -701,18 +701,18 @@
   },
   {
    "month": "2026-11",
-   "us_net_cad": -38399,
-   "ab_net_cad": -3240885,
+   "us_net_cad": -358122,
+   "ab_net_cad": -3367965,
    "load_mwh": 4767624,
    "gen_mwh": 4590095,
    "peak_load_mw": 9773,
    "avg_load_mw": 7946,
    "load_hours": 600,
    "load_partial": true,
-   "us_net_mwh": -20923,
-   "ab_net_mwh": -250949,
+   "us_net_mwh": -26433,
+   "ab_net_mwh": -258029,
    "exp_mwh": 145954,
-   "imp_mwh": 417826,
+   "imp_mwh": 430416,
    "est": true
   }
  ],
@@ -1199,7 +1199,7 @@
    "us_net_mwh": -3267,
    "ab_net_mwh": -8436,
    "us_net_cad": -309102,
-   "ab_net_cad": -122174,
+   "ab_net_cad": -122173,
    "midc_cad": 82.5,
    "pool_cad": 30.56
   },
@@ -1250,21 +1250,21 @@
   },
   {
    "date": "2026-11-27",
-   "us_net_mwh": -20292,
+   "us_net_mwh": -19964,
    "ab_net_mwh": -21166,
-   "us_net_cad": -1137282,
+   "us_net_cad": -1119123,
    "ab_net_cad": -303057,
    "midc_cad": 59.89,
    "pool_cad": 14.26
   },
   {
    "date": "2026-11-28",
-   "us_net_mwh": -3010,
-   "ab_net_mwh": -5085,
-   "us_net_cad": -142056,
-   "ab_net_cad": -108360,
+   "us_net_mwh": -8848,
+   "ab_net_mwh": -12164,
+   "us_net_cad": -479939,
+   "ab_net_cad": -235441,
    "midc_cad": 59.0,
-   "pool_cad": 21.32
+   "pool_cad": 19.89
   }
  ],
  "sources": {
@@ -1275,8 +1275,8 @@
   },
   "us_bch5": {
    "from": "2026-11-27T01:00:00-07:00",
-   "to": "2026-11-28T05:00:00-07:00",
-   "hours": 29
+   "to": "2026-11-28T13:00:00-07:00",
+   "hours": 37
   },
   "us_eia": {
    "from": "2026-11-01T00:00:00-07:00",
@@ -1290,26 +1290,26 @@
   },
   "ab_bch5": {
    "from": "2026-11-01T00:00:00-07:00",
-   "to": "2026-11-28T05:00:00-07:00",
-   "hours": 654
+   "to": "2026-11-28T13:00:00-07:00",
+   "hours": 662
   }
  },
  "live": {
   "bch": {
-   "t_utc": "2026-11-28T13:10:00+00:00",
-   "us_mw": -751.0,
-   "ab_mw": -875.0
+   "t_utc": "2026-11-28T20:55:00+00:00",
+   "us_mw": -613.0,
+   "ab_mw": -836.0
   },
   "pool_price": {
-   "t_utc": "2026-11-28T12:00:00+00:00",
-   "cad_mwh": 18.2
+   "t_utc": "2026-11-28T19:00:00+00:00",
+   "cad_mwh": 13.49
   },
   "aeso": {
-   "as_of_mpt": "2026-11-28 07:14",
-   "bc_to_ab_mw": -868,
+   "as_of_mpt": "2026-11-28 15:01",
+   "bc_to_ab_mw": -765,
    "ties_into_ab_mw": {
-    "British Columbia": -868,
-    "Montana": -98,
+    "British Columbia": -765,
+    "Montana": -30,
     "Saskatchewan": 0
    }
   }
@@ -1387,27 +1387,27 @@
    "mtd": {
     "label": "November 2026 to date",
     "base": {
-     "timing_cad": 4111554,
-     "timing_us_cad": 1335854,
-     "timing_ab_cad": 2775700,
-     "spread_cad": 5750424,
+     "timing_cad": 4175261,
+     "timing_us_cad": 1375467,
+     "timing_ab_cad": 2799794,
+     "spread_cad": 5740711,
      "matched_mwh": 145954,
      "avg_exp_price": 72.61,
-     "avg_imp_price": 33.21,
-     "net_cad": -3279283,
-     "imp_cad": 13877308,
+     "avg_imp_price": 33.28,
+     "net_cad": -3726087,
+     "imp_cad": 14324112,
      "exp_cad": 10598024
     },
     "peak_only": {
-     "timing_cad": 4580328,
-     "timing_us_cad": 1804628,
-     "timing_ab_cad": 2775700,
-     "spread_cad": 6670736,
+     "timing_cad": 4674219,
+     "timing_us_cad": 1874425,
+     "timing_ab_cad": 2799794,
+     "spread_cad": 6668511,
      "matched_mwh": 145954,
      "avg_exp_price": 81.1,
-     "avg_imp_price": 35.39,
-     "net_cad": -2951948,
-     "imp_cad": 14788625,
+     "avg_imp_price": 35.41,
+     "net_cad": -3404130,
+     "imp_cad": 15240807,
      "exp_cad": 11836677
     }
    },
@@ -1441,27 +1441,27 @@
    "ytd": {
     "label": "2026 to date",
     "base": {
-     "timing_cad": 59821603,
-     "timing_us_cad": 18537479,
-     "timing_ab_cad": 41284124,
-     "spread_cad": 56296171,
+     "timing_cad": 59885309,
+     "timing_us_cad": 18577092,
+     "timing_ab_cad": 41308217,
+     "spread_cad": 56286458,
      "matched_mwh": 1620379,
      "avg_exp_price": 50.5,
-     "avg_imp_price": 19.02,
-     "net_cad": 412760350,
-     "imp_cad": 44708045,
+     "avg_imp_price": 19.11,
+     "net_cad": 412313546,
+     "imp_cad": 45154848,
      "exp_cad": 457468395
     },
     "peak_only": {
-     "timing_cad": 63313260,
-     "timing_us_cad": 22029137,
-     "timing_ab_cad": 41284124,
-     "spread_cad": 62749220,
+     "timing_cad": 63407151,
+     "timing_us_cad": 22098934,
+     "timing_ab_cad": 41308217,
+     "spread_cad": 62746996,
      "matched_mwh": 1620379,
      "avg_exp_price": 54.87,
-     "avg_imp_price": 19.93,
-     "net_cad": 450224572,
-     "imp_cad": 46848939,
+     "avg_imp_price": 20.01,
+     "net_cad": 449772390,
+     "imp_cad": 47301121,
      "exp_cad": 497073511
     }
    },
@@ -1672,11 +1672,11 @@
    },
    {
     "month": "2026-11",
-    "timing_cad": 4111554,
-    "spread_cad": 5750424,
-    "timing_cad_peak_only": 4580328,
-    "spread_cad_peak_only": 6670736,
-    "net_cad_peak_only": -2951948
+    "timing_cad": 4175261,
+    "spread_cad": 5740711,
+    "timing_cad_peak_only": 4674219,
+    "spread_cad_peak_only": 6668511,
+    "net_cad_peak_only": -3404130
    }
   ]
  },
@@ -2185,11 +2185,11 @@
   },
   "bch5": {
    "label": "BC Hydro 5-min real-time page",
-   "t": "2026-11-28T13:10:00+00:00"
+   "t": "2026-11-28T20:55:00+00:00"
   },
   "pool": {
    "label": "AESO pool price",
-   "t": "2026-11-28T13:00:00+00:00"
+   "t": "2026-11-28T20:00:00+00:00"
   },
   "load": {
    "label": "BC load (BC Hydro balancing authority, hourly)",
@@ -2208,35 +2208,35 @@
   },
   "res_williston": {
    "label": "Williston (BC Hydro hydromet, Schooler Creek)",
-   "t": "2026-11-28T11:00:00+00:00"
+   "t": "2026-11-28T19:00:00+00:00"
   },
   "res_dinosaur": {
    "label": "Dinosaur / Peace Canyon (BC Hydro hydromet)",
-   "t": "2026-11-28T12:00:00+00:00"
+   "t": "2026-11-28T20:00:00+00:00"
   },
   "res_sitec": {
    "label": "Site C / Naache Mege (BC Hydro hydromet)",
-   "t": "2026-11-28T12:00:00+00:00"
+   "t": "2026-11-28T20:00:00+00:00"
   },
   "res_mica": {
    "label": "Mica / Kinbasket (Corps CWMS, confirmed by BC Hydro grt.txt)",
-   "t": "2026-11-28T11:00:00+00:00"
+   "t": "2026-11-28T19:00:00+00:00"
   },
   "res_arrow": {
    "label": "Arrow / Keenleyside (Corps CWMS)",
-   "t": "2026-11-28T11:00:00+00:00"
+   "t": "2026-11-28T19:00:00+00:00"
   },
   "res_duncan": {
    "label": "Duncan (Corps CWMS)",
-   "t": "2026-11-28T11:00:00+00:00"
+   "t": "2026-11-28T19:00:00+00:00"
   },
   "res_kootenay": {
    "label": "Kootenay Lake at Queens Bay (WSC 08NH064)",
-   "t": "2026-11-28T12:00:00+00:00"
+   "t": "2026-11-28T20:00:00+00:00"
   }
  },
  "reservoirs": {
-  "generated": "2026-11-28T06:15-07:00",
+  "generated": "2026-11-28T14:02-07:00",
   "projects": {
    "williston": {
     "id": "williston",
@@ -2246,18 +2246,18 @@
     "lat": 56.02,
     "lon": -122.2,
     "note": "Licence live range 642.04\u2013672.08 m (32 MAF). The Peace Water Use Plan often uses a higher normal minimum of 654.41 m.",
-    "as_of": "2026-11-28T11:00:00+00:00",
-    "elev_m": 668.611,
-    "elev_ft": 2193.61,
+    "as_of": "2026-11-28T19:00:00+00:00",
+    "elev_m": 668.621,
+    "elev_ft": 2193.64,
     "pct": 88.5,
-    "live_m3": 34913487317.0,
-    "live_acft": 28304867.0,
+    "live_m3": 34926627014.0,
+    "live_acft": 28315520.0,
     "live_capacity_m3": 39471648000.0,
-    "gwh": 12837.0,
+    "gwh": 12842.0,
     "d7": {
-     "elev_m": -0.193,
+     "elev_m": -0.179,
      "pct_pt": -0.6,
-     "from_as_of": "2026-11-21T23:00:00+00:00"
+     "from_as_of": "2026-11-22T07:00:00+00:00"
     },
     "outflow_cfs": null,
     "source": "hydromet:wsc",
@@ -2283,18 +2283,18 @@
     "lat": 56.0,
     "lon": -122.08,
     "note": "Re-regulating pond under Williston. Live storage is about 25 million m\u00b3 (0.02 MAF).",
-    "as_of": "2026-11-28T12:00:00+00:00",
-    "elev_m": 502.323,
-    "elev_ft": 1648.04,
-    "pct": 79.6,
-    "live_m3": 19642079.0,
-    "live_acft": 15924.0,
+    "as_of": "2026-11-28T20:00:00+00:00",
+    "elev_m": 502.488,
+    "elev_ft": 1648.58,
+    "pct": 85.2,
+    "live_m3": 21037233.0,
+    "live_acft": 17055.0,
     "live_capacity_m3": 24690000.0,
-    "gwh": 1.9,
+    "gwh": 2.0,
     "d7": {
-     "elev_m": 0.583,
-     "pct_pt": 20.0,
-     "from_as_of": "2026-11-22T00:00:00+00:00"
+     "elev_m": 0.627,
+     "pct_pt": 21.5,
+     "from_as_of": "2026-11-22T08:00:00+00:00"
     },
     "outflow_cfs": null,
     "source": "hydromet:dir",
@@ -2313,18 +2313,18 @@
     "lat": 56.19,
     "lon": -120.91,
     "note": "Run-of-river-ish: 1.8 m operating range, 165 million m\u00b3 (0.13 MAF, 0.4% of Williston). Head is an assumed 52 m.",
-    "as_of": "2026-11-28T12:00:00+00:00",
-    "elev_m": 461.395,
-    "elev_ft": 1513.76,
-    "pct": 77.5,
-    "live_m3": 127875000.0,
-    "live_acft": 103670.0,
+    "as_of": "2026-11-28T20:00:00+00:00",
+    "elev_m": 461.268,
+    "elev_ft": 1513.35,
+    "pct": 70.4,
+    "live_m3": 116233333.0,
+    "live_acft": 94232.0,
     "live_capacity_m3": 165000000.0,
-    "gwh": 15.9,
+    "gwh": 14.5,
     "d7": {
-     "elev_m": -0.176,
-     "pct_pt": -9.8,
-     "from_as_of": "2026-11-22T00:00:00+00:00"
+     "elev_m": -0.289,
+     "pct_pt": -16.1,
+     "from_as_of": "2026-11-22T08:00:00+00:00"
     },
     "outflow_cfs": null,
     "source": "hydromet:cwy",
@@ -2343,18 +2343,18 @@
     "lat": 52.08,
     "lon": -118.3,
     "note": "Storage is interpolated from official USACE elevation\u2013storage points because the hourly storage timeseries is often empty.",
-    "as_of": "2026-11-28T11:00:00+00:00",
-    "elev_m": 746.696,
-    "elev_ft": 2449.79,
+    "as_of": "2026-11-28T19:00:00+00:00",
+    "elev_m": 746.699,
+    "elev_ft": 2449.8,
     "pct": 79.0,
-    "live_m3": 11747055715.0,
-    "live_acft": 9523507.0,
+    "live_m3": 11748293497.0,
+    "live_acft": 9524511.0,
     "live_capacity_m3": 14867504484.0,
     "gwh": 4035.0,
     "d7": {
-     "elev_m": -0.286,
-     "pct_pt": -0.8,
-     "from_as_of": "2026-11-21T23:00:00+00:00"
+     "elev_m": -0.226,
+     "pct_pt": -0.6,
+     "from_as_of": "2026-11-22T07:00:00+00:00"
     },
     "outflow_cfs": 0.0,
     "source": "cwms:MCDB.Elev-Forebay.Inst.1Hour.0.BCHYDRO-REV",
@@ -2373,18 +2373,18 @@
     "lat": 49.342,
     "lon": -117.774,
     "note": "Local energy uses an assumed 22 m head. Most of this water's energy is realized below the border.",
-    "as_of": "2026-11-28T11:00:00+00:00",
-    "elev_m": 434.456,
-    "elev_ft": 1425.38,
-    "pct": 67.5,
-    "live_m3": 5915069463.0,
-    "live_acft": 4795432.0,
+    "as_of": "2026-11-28T19:00:00+00:00",
+    "elev_m": 434.392,
+    "elev_ft": 1425.17,
+    "pct": 67.2,
+    "live_m3": 5885602860.0,
+    "live_acft": 4771543.0,
     "live_capacity_m3": 8757708000.0,
-    "gwh": 312.0,
+    "gwh": 311.0,
     "d7": {
-     "elev_m": -0.567,
-     "pct_pt": -3.1,
-     "from_as_of": "2026-11-21T23:00:00+00:00"
+     "elev_m": -0.616,
+     "pct_pt": -3.3,
+     "from_as_of": "2026-11-22T07:00:00+00:00"
     },
     "outflow_cfs": null,
     "source": "cwms:ARDB.Elev-Forebay.Inst.0.0.BCHYDRO-REV",
@@ -2403,18 +2403,18 @@
     "lat": 50.25,
     "lon": -116.94,
     "note": "Storage only: no generators. Energy is realized downstream on the Kootenay.",
-    "as_of": "2026-11-28T11:00:00+00:00",
-    "elev_m": 569.449,
-    "elev_ft": 1868.27,
-    "pct": 75.8,
-    "live_m3": 1307413558.0,
-    "live_acft": 1059939.0,
+    "as_of": "2026-11-28T19:00:00+00:00",
+    "elev_m": 569.418,
+    "elev_ft": 1868.17,
+    "pct": 75.7,
+    "live_m3": 1305653382.0,
+    "live_acft": 1058512.0,
     "live_capacity_m3": 1725145128.0,
     "gwh": null,
     "d7": {
-     "elev_m": -0.515,
+     "elev_m": -0.521,
      "pct_pt": -1.7,
-     "from_as_of": "2026-11-21T23:00:00+00:00"
+     "from_as_of": "2026-11-22T07:00:00+00:00"
     },
     "outflow_cfs": null,
     "source": "cwms:DCDB.Elev-Forebay.Inst.1Hour.0.BCHYDRO-REV",
@@ -2432,18 +2432,18 @@
     "lat": 49.654,
     "lon": -116.93,
     "note": "Natural lake regulated by Corra Linn (FortisBC) under the IJC 1938 Order of Approval. Percent is of the 6-ft IJC band (1739.32\u20131745.32 ft at Queens Bay). The dashed mark is the Order maximum for this date, not a historical median. No stored-energy figure: the lake is not a simple plant head-pond.",
-    "as_of": "2026-11-28T12:00:00+00:00",
-    "elev_m": 531.698,
-    "elev_ft": 1744.42,
-    "pct": 84.9,
+    "as_of": "2026-11-28T20:00:00+00:00",
+    "elev_m": 531.701,
+    "elev_ft": 1744.43,
+    "pct": 85.1,
     "live_m3": null,
     "live_acft": null,
     "live_capacity_m3": null,
     "gwh": null,
     "d7": {
-     "elev_m": 0.098,
-     "pct_pt": 5.3,
-     "from_as_of": "2026-11-22T00:00:00+00:00"
+     "elev_m": 0.081,
+     "pct_pt": 4.4,
+     "from_as_of": "2026-11-22T08:00:00+00:00"
     },
     "outflow_cfs": null,
     "source": "wsc:08NH064",
@@ -2458,10 +2458,10 @@
     "min_ft": 1739.32,
     "max_ft": 1745.32,
     "ijc_max_ft": 1745.32,
-    "ft_below_ijc_max": 0.9
+    "ft_below_ijc_max": 0.89
    }
   },
-  "total_gwh": 17202.0,
+  "total_gwh": 17204.0,
   "total_gwh_note": "Sum of local stored-energy estimates for projects with a head assumption (Williston, Dinosaur, Site C, Mica, Arrow). Duncan is excluded.",
   "series": {
    "williston": [
@@ -2951,7 +2951,7 @@
     },
     {
      "t": "2026-11-29T00:00:00+00:00",
-     "pct": 71.8
+     "pct": 71.5
     }
    ],
    "duncan": [
@@ -3189,7 +3189,7 @@
     },
     {
      "t": "2026-11-29T00:00:00+00:00",
-     "pct": 75.8
+     "pct": 75.7
     }
    ],
    "kootenay": [
@@ -3427,7 +3427,7 @@
     },
     {
      "t": "2026-11-29T00:00:00+00:00",
-     "pct": 84.9
+     "pct": 85.1
     }
    ]
   },
@@ -3561,7 +3561,7 @@
     },
     {
      "t": "2026-11-28T00:00:00+00:00",
-     "pct": 79.6
+     "pct": 85.2
     }
    ],
    "sitec": [
@@ -3627,7 +3627,7 @@
     },
     {
      "t": "2026-11-28T00:00:00+00:00",
-     "pct": 77.5
+     "pct": 70.4
     }
    ],
    "mica": [
@@ -4599,7 +4599,7 @@
     },
     {
      "t": "2026-11-28T00:00:00+00:00",
-     "pct": 71.8
+     "pct": 71.5
     }
    ],
    "duncan": [
@@ -5085,7 +5085,7 @@
     },
     {
      "t": "2026-11-28T00:00:00+00:00",
-     "pct": 75.8
+     "pct": 75.7
     }
    ],
    "kootenay": [
@@ -5571,114 +5571,114 @@
     },
     {
      "t": "2026-11-28T00:00:00+00:00",
-     "pct": 84.9
+     "pct": 85.1
     }
    ]
   },
   "data_through": {
    "res_williston": {
     "label": "Williston (BC Hydro hydromet, Schooler Creek)",
-    "t": "2026-11-28T11:00:00+00:00"
+    "t": "2026-11-28T19:00:00+00:00"
    },
    "res_dinosaur": {
     "label": "Dinosaur / Peace Canyon (BC Hydro hydromet)",
-    "t": "2026-11-28T12:00:00+00:00"
+    "t": "2026-11-28T20:00:00+00:00"
    },
    "res_sitec": {
     "label": "Site C / Naache Mege (BC Hydro hydromet)",
-    "t": "2026-11-28T12:00:00+00:00"
+    "t": "2026-11-28T20:00:00+00:00"
    },
    "res_mica": {
     "label": "Mica / Kinbasket (Corps CWMS, confirmed by BC Hydro grt.txt)",
-    "t": "2026-11-28T11:00:00+00:00"
+    "t": "2026-11-28T19:00:00+00:00"
    },
    "res_arrow": {
     "label": "Arrow / Keenleyside (Corps CWMS)",
-    "t": "2026-11-28T11:00:00+00:00"
+    "t": "2026-11-28T19:00:00+00:00"
    },
    "res_duncan": {
     "label": "Duncan (Corps CWMS)",
-    "t": "2026-11-28T11:00:00+00:00"
+    "t": "2026-11-28T19:00:00+00:00"
    },
    "res_kootenay": {
     "label": "Kootenay Lake at Queens Bay (WSC 08NH064)",
-    "t": "2026-11-28T12:00:00+00:00"
+    "t": "2026-11-28T20:00:00+00:00"
    }
   },
   "sources": {
    "wsc": {
     "ok": true,
     "url": "https://www.bchydro.com/info/res_hydromet/data/wsc.txt",
-    "n": 2069,
+    "n": 2165,
     "from": "2026-11-21T07:00:00+00:00",
-    "to": "2026-11-28T11:00:00+00:00",
-    "last_elev_m": 668.611
+    "to": "2026-11-28T19:00:00+00:00",
+    "last_elev_m": 668.621
    },
    "dir": {
     "ok": true,
     "url": "https://www.bchydro.com/info/res_hydromet/data/dir.txt",
-    "n": 2077,
+    "n": 2173,
     "from": "2026-11-21T07:00:00+00:00",
-    "to": "2026-11-28T12:00:00+00:00",
-    "last_elev_m": 502.323
+    "to": "2026-11-28T20:00:00+00:00",
+    "last_elev_m": 502.488
    },
    "cwy": {
     "ok": true,
     "url": "https://www.bchydro.com/info/res_hydromet/data/cwy.txt",
-    "n": 2074,
+    "n": 2170,
     "from": "2026-11-21T07:00:00+00:00",
-    "to": "2026-11-28T12:00:00+00:00",
-    "last_elev_m": 461.395
+    "to": "2026-11-28T20:00:00+00:00",
+    "last_elev_m": 461.268
    },
    "grt": {
     "ok": true,
     "url": "https://www.bchydro.com/info/res_hydromet/data/grt.txt",
-    "n": 2072,
+    "n": 2168,
     "from": "2026-11-21T07:00:00+00:00",
-    "to": "2026-11-28T11:00:00+00:00",
-    "last_elev_m": 746.679
+    "to": "2026-11-28T19:00:00+00:00",
+    "last_elev_m": 746.688
    },
    "cfc": {
     "ok": true,
     "url": "https://www.bchydro.com/info/res_hydromet/data/cfc.txt",
-    "last_elev_m": 461.373,
-    "to": "2026-11-28T12:00:00+00:00"
+    "last_elev_m": 461.271,
+    "to": "2026-11-28T20:00:00+00:00"
    },
    "mica elev": {
     "ok": true,
-    "url": "https://cwms-data.usace.army.mil/cwms-data/timeseries?name=MCDB.Elev-Forebay.Inst.1Hour.0.BCHYDRO-REV&office=NWDP&begin=2026-11-14T13%3A14%3A46Z&end=2026-11-28T13%3A14%3A46Z&page-size=20000&units=ft",
+    "url": "https://cwms-data.usace.army.mil/cwms-data/timeseries?name=MCDB.Elev-Forebay.Inst.1Hour.0.BCHYDRO-REV&office=NWDP&begin=2026-11-14T21%3A02%3A00Z&end=2026-11-28T21%3A02%3A00Z&page-size=20000&units=ft",
     "n": 334,
-    "from": "2026-11-14T14:00:00+00:00",
-    "to": "2026-11-28T11:00:00+00:00",
-    "last": 2449.79
+    "from": "2026-11-14T22:00:00+00:00",
+    "to": "2026-11-28T19:00:00+00:00",
+    "last": 2449.8
    },
    "mica outflow": {
     "ok": true,
-    "url": "https://cwms-data.usace.army.mil/cwms-data/timeseries?name=MCDB.Flow-Out.Ave.1Hour.1Hour.BCHYDRO-REV&office=NWDP&begin=2026-11-14T13%3A14%3A46Z&end=2026-11-28T13%3A14%3A46Z&page-size=20000&units=cfs",
+    "url": "https://cwms-data.usace.army.mil/cwms-data/timeseries?name=MCDB.Flow-Out.Ave.1Hour.1Hour.BCHYDRO-REV&office=NWDP&begin=2026-11-14T21%3A02%3A00Z&end=2026-11-28T21%3A02%3A00Z&page-size=20000&units=cfs",
     "n": 334,
-    "from": "2026-11-14T14:00:00+00:00",
-    "to": "2026-11-28T11:00:00+00:00",
+    "from": "2026-11-14T22:00:00+00:00",
+    "to": "2026-11-28T19:00:00+00:00",
     "last": 0.0
    },
    "arrow elev": {
     "ok": true,
-    "url": "https://cwms-data.usace.army.mil/cwms-data/timeseries?name=ARDB.Elev-Forebay.Inst.0.0.BCHYDRO-REV&office=NWDP&begin=2026-11-14T13%3A14%3A46Z&end=2026-11-28T13%3A14%3A46Z&page-size=20000&units=ft",
+    "url": "https://cwms-data.usace.army.mil/cwms-data/timeseries?name=ARDB.Elev-Forebay.Inst.0.0.BCHYDRO-REV&office=NWDP&begin=2026-11-14T21%3A02%3A00Z&end=2026-11-28T21%3A02%3A00Z&page-size=20000&units=ft",
     "n": 334,
-    "from": "2026-11-14T14:00:00+00:00",
-    "to": "2026-11-28T11:00:00+00:00",
-    "last": 1425.38
+    "from": "2026-11-14T22:00:00+00:00",
+    "to": "2026-11-28T19:00:00+00:00",
+    "last": 1425.17
    },
    "arrow stor": {
     "ok": true,
-    "url": "https://cwms-data.usace.army.mil/cwms-data/timeseries?name=ARDB.Stor.Inst.0.0.BCHYDRO-REV&office=NWDP&begin=2026-11-14T13%3A14%3A46Z&end=2026-11-28T13%3A14%3A46Z&page-size=20000&units=ac-ft",
+    "url": "https://cwms-data.usace.army.mil/cwms-data/timeseries?name=ARDB.Stor.Inst.0.0.BCHYDRO-REV&office=NWDP&begin=2026-11-14T21%3A02%3A00Z&end=2026-11-28T21%3A02%3A00Z&page-size=20000&units=ac-ft",
     "n": 333,
-    "from": "2026-11-14T14:00:00+00:00",
-    "to": "2026-11-28T10:00:00+00:00",
-    "last": 5022731.624
+    "from": "2026-11-14T22:00:00+00:00",
+    "to": "2026-11-28T18:00:00+00:00",
+    "last": 4998842.704
    },
    "arrow outflow": {
     "ok": true,
-    "url": "https://cwms-data.usace.army.mil/cwms-data/timeseries?name=ARDB.Flow-Out.Ave.~1Day.1Day.BCHYDRO-REV&office=NWDP&begin=2026-11-14T13%3A14%3A46Z&end=2026-11-28T13%3A14%3A46Z&page-size=20000&units=cfs",
+    "url": "https://cwms-data.usace.army.mil/cwms-data/timeseries?name=ARDB.Flow-Out.Ave.~1Day.1Day.BCHYDRO-REV&office=NWDP&begin=2026-11-14T21%3A02%3A00Z&end=2026-11-28T21%3A02%3A00Z&page-size=20000&units=cfs",
     "n": 13,
     "from": "2026-11-15T07:00:00+00:00",
     "to": "2026-11-27T07:00:00+00:00",
@@ -5686,15 +5686,15 @@
    },
    "duncan elev": {
     "ok": true,
-    "url": "https://cwms-data.usace.army.mil/cwms-data/timeseries?name=DCDB.Elev-Forebay.Inst.1Hour.0.BCHYDRO-REV&office=NWDP&begin=2026-11-14T13%3A14%3A46Z&end=2026-11-28T13%3A14%3A46Z&page-size=20000&units=ft",
+    "url": "https://cwms-data.usace.army.mil/cwms-data/timeseries?name=DCDB.Elev-Forebay.Inst.1Hour.0.BCHYDRO-REV&office=NWDP&begin=2026-11-14T21%3A02%3A00Z&end=2026-11-28T21%3A02%3A00Z&page-size=20000&units=ft",
     "n": 334,
-    "from": "2026-11-14T14:00:00+00:00",
-    "to": "2026-11-28T11:00:00+00:00",
-    "last": 1868.27
+    "from": "2026-11-14T22:00:00+00:00",
+    "to": "2026-11-28T19:00:00+00:00",
+    "last": 1868.17
    },
    "duncan outflow": {
     "ok": true,
-    "url": "https://cwms-data.usace.army.mil/cwms-data/timeseries?name=DCDB.Flow-Out.Ave.~1Day.1Day.BCHYDRO-REV&office=NWDP&begin=2026-11-14T13%3A14%3A46Z&end=2026-11-28T13%3A14%3A46Z&page-size=20000&units=cfs",
+    "url": "https://cwms-data.usace.army.mil/cwms-data/timeseries?name=DCDB.Flow-Out.Ave.~1Day.1Day.BCHYDRO-REV&office=NWDP&begin=2026-11-14T21%3A02%3A00Z&end=2026-11-28T21%3A02%3A00Z&page-size=20000&units=cfs",
     "n": 13,
     "from": "2026-11-15T07:00:00+00:00",
     "to": "2026-11-27T07:00:00+00:00",
@@ -5704,18 +5704,18 @@
     "ok": true,
     "url": "https://wateroffice.ec.gc.ca/services/real_time_data/csv/inline",
     "station": "08NH064",
-    "n": 4027,
+    "n": 4029,
     "hourly": 336,
-    "from": "2026-11-14T13:00:00+00:00",
-    "to": "2026-11-28T12:00:00+00:00",
-    "last_elev_m": 531.698
+    "from": "2026-11-14T21:00:00+00:00",
+    "to": "2026-11-28T20:00:00+00:00",
+    "last_elev_m": 531.701
    },
    "kootenay_fortis": {
     "ok": true,
     "url": "https://secure.fortisbc.com/lakelevel/lakes.jsp",
-    "nelson_ft": 1744.36,
-    "nelson_m": 531.68,
-    "nelson_as_of": "Nov 28 2026 06:10:00",
+    "nelson_ft": 1744.39,
+    "nelson_m": 531.69,
+    "nelson_as_of": "Nov 28 2026 14:00:00",
     "forecast": "Nov 25, 2026: Kootenay Lake is forecast to decrease to 1744.30 at Queens Bay by December 5, 2026."
    }
   },
@@ -5728,9 +5728,9 @@
    "kootenay": "Level is WSC 08NH064 Kootenay Lake at Queens Bay, geodetic (GSC Datum 1928 Adjustment), via the ECCC / wateroffice APIs. This is the IJC reference gauge and matches FortisBC's Queen's Bay reading. 08NJ158 is 'Kootenay Lake Outflow near Corra Linn' (assumed datum, not realtime) and is not used. FortisBC also publishes a Nelson reading on secure.fortisbc.com/lakelevel/lakes.jsp (scraped as a supplement only). CWMS CORB is Corra Linn forebay, which is not the same as Queens Bay lake level and returned no points in a test pull. No stored-energy estimate is published for the lake.",
    "eta": 0.88
   },
-  "history_rows": 40305,
+  "history_rows": 40369,
   "history_from": "2025-10-17T02:00:00+00:00",
-  "history_to": "2026-11-28T12:00:00+00:00"
+  "history_to": "2026-11-28T20:00:00+00:00"
  },
  "peak_events": {
   "events": [
@@ -6558,7 +6558,7 @@
        "ab_price_cad": 24.3,
        "ab_price_hours": 2,
        "bc_load_avg_mw": null,
-       "net_export_mw": -1695
+       "net_export_mw": -1681
       },
       {
        "date": "2026-11-24",
