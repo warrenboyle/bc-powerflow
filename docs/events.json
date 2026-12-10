@@ -16,6 +16,14 @@
    "source": "BC Hydro Peak Saver email",
    "note": "",
    "noticed_at": "2026-11-24T16:14:22-07:00"
+  },
+  {
+   "date": "2026-12-11",
+   "start": "17:00",
+   "end": "20:00",
+   "source": "BC Hydro Peak Saver email",
+   "note": "",
+   "noticed_at": "2026-12-10T02:14:36-07:00"
   }
  ]
 }
