@@ -10075,6 +10075,7 @@ t_utc,project,elev_m,elev_ft,storage_acft,outflow_cfs,source
 2026-12-16T19:00Z,arrow,432.4441,1418.7800,4250483.7000,,cwms:ARDB.Elev-Forebay.Inst.0.0.BCHYDRO-REV
 2026-12-16T20:00Z,arrow,432.4350,1418.7500,4247101.5000,,cwms:ARDB.Elev-Forebay.Inst.0.0.BCHYDRO-REV
 2026-12-16T21:00Z,arrow,432.4472,1418.7900,4251611.1000,,cwms:ARDB.Elev-Forebay.Inst.0.0.BCHYDRO-REV
+2026-12-16T22:00Z,arrow,432.4502,1418.8000,,,cwms:ARDB.Elev-Forebay.Inst.0.0.BCHYDRO-REV
 2026-11-13T08:00Z,dinosaur,502.1320,1647.4150,,,hydromet:dir
 2026-11-13T09:00Z,dinosaur,502.1390,1647.4380,,,hydromet:dir
 2026-11-13T10:00Z,dinosaur,502.1840,1647.5850,,,hydromet:dir
@@ -21050,6 +21051,8 @@ t_utc,project,elev_m,elev_ft,storage_acft,outflow_cfs,source
 2026-12-16T19:00Z,duncan,567.9460,1863.3400,,,cwms:DCDB.Elev-Forebay.Inst.1Hour.0.BCHYDRO-REV
 2026-12-16T20:00Z,duncan,567.9399,1863.3200,,,cwms:DCDB.Elev-Forebay.Inst.1Hour.0.BCHYDRO-REV
 2026-12-16T21:00Z,duncan,567.9277,1863.2800,,,cwms:DCDB.Elev-Forebay.Inst.1Hour.0.BCHYDRO-REV
+2026-12-16T22:00Z,duncan,567.9277,1863.2800,,,cwms:DCDB.Elev-Forebay.Inst.1Hour.0.BCHYDRO-REV
+2026-12-16T23:00Z,duncan,567.9308,1863.2900,,,cwms:DCDB.Elev-Forebay.Inst.1Hour.0.BCHYDRO-REV
 2026-11-13T08:00Z,kinbasket,747.5040,2452.4410,,,hydromet:grt
 2026-11-13T09:00Z,kinbasket,747.5090,2452.4570,,,hydromet:grt
 2026-11-13T10:00Z,kinbasket,747.5100,2452.4610,,,hydromet:grt
@@ -42230,8 +42233,8 @@ t_utc,project,elev_m,elev_ft,storage_acft,outflow_cfs,source
 2026-12-16T19:00Z,mica,745.7481,2446.6800,,52690.0000,cwms:MCDB.Elev-Forebay.Inst.1Hour.0.BCHYDRO-REV
 2026-12-16T20:00Z,mica,745.7328,2446.6300,,52760.0000,cwms:MCDB.Elev-Forebay.Inst.1Hour.0.BCHYDRO-REV
 2026-12-16T21:00Z,mica,745.7206,2446.5900,,52800.0000,cwms:MCDB.Elev-Forebay.Inst.1Hour.0.BCHYDRO-REV
-2026-12-16T22:00Z,mica,745.6400,2446.3250,,,"hydromet:grt (Kinbasket gauge, used as Mica pool)"
-2026-12-16T23:00Z,mica,745.6340,2446.3060,,,"hydromet:grt (Kinbasket gauge, used as Mica pool)"
+2026-12-16T22:00Z,mica,745.6400,2446.3250,,52800.0000,"hydromet:grt (Kinbasket gauge, used as Mica pool)"
+2026-12-16T23:00Z,mica,745.6340,2446.3060,,52800.0000,"hydromet:grt (Kinbasket gauge, used as Mica pool)"
 2026-11-13T08:00Z,sitec,461.5540,1514.2850,,,hydromet:cwy
 2026-11-13T09:00Z,sitec,461.5480,1514.2650,,,hydromet:cwy
 2026-11-13T10:00Z,sitec,461.5450,1514.2550,,,hydromet:cwy
