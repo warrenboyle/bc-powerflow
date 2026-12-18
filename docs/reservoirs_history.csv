@@ -10097,7 +10097,10 @@ t_utc,project,elev_m,elev_ft,storage_acft,outflow_cfs,source
 2026-12-17T17:00Z,arrow,432.3801,1418.5700,4226808.2000,,cwms:ARDB.Elev-Forebay.Inst.0.0.BCHYDRO-REV
 2026-12-17T18:00Z,arrow,432.3618,1418.5100,4220043.8000,,cwms:ARDB.Elev-Forebay.Inst.0.0.BCHYDRO-REV
 2026-12-17T19:00Z,arrow,432.3527,1418.4800,4216661.6000,,cwms:ARDB.Elev-Forebay.Inst.0.0.BCHYDRO-REV
-2026-12-17T20:00Z,arrow,432.3558,1418.4900,,,cwms:ARDB.Elev-Forebay.Inst.0.0.BCHYDRO-REV
+2026-12-17T20:00Z,arrow,432.3558,1418.4900,4217789.0000,,cwms:ARDB.Elev-Forebay.Inst.0.0.BCHYDRO-REV
+2026-12-17T21:00Z,arrow,432.3558,1418.4900,4217789.0000,,cwms:ARDB.Elev-Forebay.Inst.0.0.BCHYDRO-REV
+2026-12-17T22:00Z,arrow,432.3466,1418.4600,4214406.8000,,cwms:ARDB.Elev-Forebay.Inst.0.0.BCHYDRO-REV
+2026-12-17T23:00Z,arrow,432.3375,1418.4300,4211024.6000,,cwms:ARDB.Elev-Forebay.Inst.0.0.BCHYDRO-REV
 2026-11-13T08:00Z,dinosaur,502.1320,1647.4150,,,hydromet:dir
 2026-11-13T09:00Z,dinosaur,502.1390,1647.4380,,,hydromet:dir
 2026-11-13T10:00Z,dinosaur,502.1840,1647.5850,,,hydromet:dir
@@ -21118,6 +21121,9 @@ t_utc,project,elev_m,elev_ft,storage_acft,outflow_cfs,source
 2026-12-17T18:00Z,duncan,567.8485,1863.0200,,,cwms:DCDB.Elev-Forebay.Inst.1Hour.0.BCHYDRO-REV
 2026-12-17T19:00Z,duncan,567.8546,1863.0400,,,cwms:DCDB.Elev-Forebay.Inst.1Hour.0.BCHYDRO-REV
 2026-12-17T20:00Z,duncan,567.8485,1863.0200,,,cwms:DCDB.Elev-Forebay.Inst.1Hour.0.BCHYDRO-REV
+2026-12-17T21:00Z,duncan,567.8302,1862.9600,,,cwms:DCDB.Elev-Forebay.Inst.1Hour.0.BCHYDRO-REV
+2026-12-17T22:00Z,duncan,567.8424,1863.0000,,,cwms:DCDB.Elev-Forebay.Inst.1Hour.0.BCHYDRO-REV
+2026-12-17T23:00Z,duncan,567.8515,1863.0300,,,cwms:DCDB.Elev-Forebay.Inst.1Hour.0.BCHYDRO-REV
 2026-11-13T08:00Z,kinbasket,747.5040,2452.4410,,,hydromet:grt
 2026-11-13T09:00Z,kinbasket,747.5090,2452.4570,,,hydromet:grt
 2026-11-13T10:00Z,kinbasket,747.5100,2452.4610,,,hydromet:grt
@@ -42365,7 +42371,9 @@ t_utc,project,elev_m,elev_ft,storage_acft,outflow_cfs,source
 2026-12-17T18:00Z,mica,745.5256,2445.9500,,41990.0000,cwms:MCDB.Elev-Forebay.Inst.1Hour.0.BCHYDRO-REV
 2026-12-17T19:00Z,mica,745.5164,2445.9200,,42980.0000,cwms:MCDB.Elev-Forebay.Inst.1Hour.0.BCHYDRO-REV
 2026-12-17T20:00Z,mica,745.5103,2445.9000,,35770.0000,cwms:MCDB.Elev-Forebay.Inst.1Hour.0.BCHYDRO-REV
-2026-12-17T21:00Z,mica,745.4390,2445.6660,,,"hydromet:grt (Kinbasket gauge, used as Mica pool)"
+2026-12-17T21:00Z,mica,745.4390,2445.6660,,35310.0000,"hydromet:grt (Kinbasket gauge, used as Mica pool)"
+2026-12-17T22:00Z,mica,745.4920,2445.8400,,40930.0000,cwms:MCDB.Elev-Forebay.Inst.1Hour.0.BCHYDRO-REV
+2026-12-17T23:00Z,mica,745.4768,2445.7900,,63780.0000,cwms:MCDB.Elev-Forebay.Inst.1Hour.0.BCHYDRO-REV
 2026-11-13T08:00Z,sitec,461.5540,1514.2850,,,hydromet:cwy
 2026-11-13T09:00Z,sitec,461.5480,1514.2650,,,hydromet:cwy
 2026-11-13T10:00Z,sitec,461.5450,1514.2550,,,hydromet:cwy
